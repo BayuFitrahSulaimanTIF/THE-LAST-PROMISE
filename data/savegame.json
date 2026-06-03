@@ -1,0 +1,37 @@
+{
+  "player_name": "Ardan",
+  "map": "desa",
+  "x": 876,
+  "y": 513,
+  "hp": 180,
+  "energy": 120,
+  "gold": 310,
+  "wood": 14,
+  "weapon": "sword",
+  "inventory": [
+    "meat",
+    "crystal_gold",
+    "crystal_blue",
+    "crystal_blue",
+    "crystal_red",
+    "arrow",
+    "meat"
+  ],
+  "drops": [],
+  "day": "Hari Senin",
+  "time_minutes": 560,
+  "chapter": 1,
+  "chapter_label": "DESA GREENDALE",
+  "quest": "Habisi monster yang menyerbu desa",
+  "completed_maps": [
+    "desa"
+  ],
+  "enemy_state": {
+    "desa": []
+  },
+  "language": "id",
+  "volume": 70,
+  "fullscreen": false,
+  "play_seconds": 41,
+  "has_save": true
+}
